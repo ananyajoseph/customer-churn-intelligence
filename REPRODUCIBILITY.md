@@ -25,4 +25,5 @@ Download the dataset from its source and set the notebook's `file_path` to your 
 5. Keep the dataset at its original source unless its terms permit redistribution. Document any local path changes in the loading cell.
 6. For local execution, install the recorded dependencies, adapt only the dataset path, restart the kernel, and run all cells. Compare against documented results with appropriate numeric tolerance.
 
-The project has not been published to GitHub. It contains no dataset, fitted model, API credential, or claimed local execution result. Before publication, review the repository license choice separately from dataset terms.
+The project is published at https://github.com/ananyajoseph/customer-churn-intelligence. It contains no dataset, fitted model, API credential, or claimed local execution result. Before publication, review the repository license choice separately from dataset terms.
+
