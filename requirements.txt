@@ -1,0 +1,10 @@
+# Partial environment specification: only these two versions were recorded in Kaggle.
+scikit-learn==1.6.1
+xgboost==3.2.0
+numpy
+pandas
+matplotlib
+scipy
+ipython
+jupyterlab
+nbformat

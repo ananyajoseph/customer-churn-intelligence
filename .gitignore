@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+kaggle.json
+access_token
+data/
+models/
+*.pkl
+*.joblib
